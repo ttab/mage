@@ -31,7 +31,7 @@ const (
 	GeneratorToolchain = "go1.27.1"
 
 	// BufVersion pins the protobuf compiler.
-	BufVersion = "v1.72.0"
+	BufVersion = "v1.75.0"
 
 	// ProtocGenGoVersion pins the message and enum generator.
 	ProtocGenGoVersion = "v1.36.12"
