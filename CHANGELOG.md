@@ -4,6 +4,11 @@ Everything from v0.10.0 onwards is documented here; earlier releases are not
 reconstructed. The entries are derived from the release tags, and the linked
 pull requests hold the detail.
 
+## [v0.17.2] - Unreleased
+
+- Dependency upgrades: pgx to v5.13.0, minio-go to v7.4.1 and
+  go.yaml.in/yaml to v3.0.6.
+
 ## [v0.17.0] - 2026-11-18
 
 - `sql:migrate`, `sql:rollback` and `sql:newMigration` work again. Since
